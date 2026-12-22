@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello World!" << endl;
+    cout << "AIUB" << endl;
 
     return 0;
 }
